@@ -24,3 +24,4 @@ The APK is written to `build/app/outputs/flutter-apk/app-debug.apk`.
 Zomato Clone (Full-Stack Food Delivery Application)
 >>>>>>> a7085effd5608b113afa69b4c2fad7bff0af2a50
 # zomato_clone_app
+# zomato_clone_app
